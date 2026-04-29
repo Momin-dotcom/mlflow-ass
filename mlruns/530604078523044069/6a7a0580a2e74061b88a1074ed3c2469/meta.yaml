@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/6th semester/ML OPS/mlops-ass2.1/mlruns/530604078523044069/6a7a0580a2e74061b88a1074ed3c2469/artifacts
+end_time: 1777441399940
+entry_point_name: ''
+experiment_id: '530604078523044069'
+lifecycle_stage: active
+run_id: 6a7a0580a2e74061b88a1074ed3c2469
+run_name: honorable-toad-345
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777441393346
+status: 4
+tags: []
+user_id: momin

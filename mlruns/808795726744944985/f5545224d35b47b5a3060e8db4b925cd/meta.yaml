@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/6th semester/ML OPS/mlops-ass2.1/mlruns/808795726744944985/f5545224d35b47b5a3060e8db4b925cd/artifacts
+end_time: 1777441718064
+entry_point_name: ''
+experiment_id: '808795726744944985'
+lifecycle_stage: active
+run_id: f5545224d35b47b5a3060e8db4b925cd
+run_name: zealous-sheep-902
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777441708929
+status: 3
+tags: []
+user_id: momin

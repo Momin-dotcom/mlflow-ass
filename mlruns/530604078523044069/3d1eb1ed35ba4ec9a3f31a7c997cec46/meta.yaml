@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/6th semester/ML OPS/mlops-ass2.1/mlruns/530604078523044069/3d1eb1ed35ba4ec9a3f31a7c997cec46/artifacts
+end_time: 1777441439743
+entry_point_name: ''
+experiment_id: '530604078523044069'
+lifecycle_stage: active
+run_id: 3d1eb1ed35ba4ec9a3f31a7c997cec46
+run_name: able-elk-376
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777441433896
+status: 3
+tags: []
+user_id: momin

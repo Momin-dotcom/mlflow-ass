@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/6th semester/ML OPS/mlops-ass2.1/mlruns/530604078523044069/da9a2b6e6a6e452580829fa9ad8ef29d/artifacts
+end_time: 1777441433896
+entry_point_name: ''
+experiment_id: '530604078523044069'
+lifecycle_stage: active
+run_id: da9a2b6e6a6e452580829fa9ad8ef29d
+run_name: victorious-ox-906
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777441424607
+status: 3
+tags: []
+user_id: momin

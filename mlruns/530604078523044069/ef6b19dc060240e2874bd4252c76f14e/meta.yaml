@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/6th semester/ML OPS/mlops-ass2.1/mlruns/530604078523044069/ef6b19dc060240e2874bd4252c76f14e/artifacts
+end_time: 1777441445837
+entry_point_name: ''
+experiment_id: '530604078523044069'
+lifecycle_stage: active
+run_id: ef6b19dc060240e2874bd4252c76f14e
+run_name: delightful-cow-455
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777441439763
+status: 3
+tags: []
+user_id: momin

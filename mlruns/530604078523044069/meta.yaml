@@ -1,0 +1,7 @@
+artifact_location: file:///D:/6th semester/ML OPS/mlops-ass2.1/mlruns/530604078523044069
+creation_time: 1777441059174
+experiment_id: '530604078523044069'
+last_update_time: 1777441059174
+lifecycle_stage: active
+name: iris-classification
+workspace: default

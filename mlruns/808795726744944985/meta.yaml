@@ -1,0 +1,7 @@
+artifact_location: file:///D:/6th semester/ML OPS/mlops-ass2.1/mlruns/808795726744944985
+creation_time: 1777441707766
+experiment_id: '808795726744944985'
+last_update_time: 1777441707766
+lifecycle_stage: active
+name: iris-retraining
+workspace: default

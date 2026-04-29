@@ -1,0 +1,10 @@
+artifact_location: file:///D:/6th semester/ML OPS/mlops-ass2.1/mlruns/530604078523044069/models/m-59f36cbaac6248f6b5d64b4167fd557b/artifacts
+creation_timestamp: 1777441439850
+experiment_id: '530604078523044069'
+last_updated_timestamp: 1777441445828
+model_id: m-59f36cbaac6248f6b5d64b4167fd557b
+model_type: null
+name: model
+source_run_id: ef6b19dc060240e2874bd4252c76f14e
+status: 2
+status_message: null
